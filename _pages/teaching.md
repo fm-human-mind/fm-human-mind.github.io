@@ -70,7 +70,7 @@ The template contains `seminar.tex` (the skeleton of the debate position, with i
 Students will develop an individual research project that integrates foundation models with real human data, such as behavioral measurements or brain recordings.
 Projects should investigate a question related to the representation, prediction, evaluation, or scientific use of foundation models of the human mind. Students are welcome to choose one of the suggested topics from the instructors as a starting point, or to develop a different idea. 
 
-There is an opportunity to optionally submit a project proposal for initial feedback by Dec 17. The instructors will provide feedback but will not grade this optional drsft. The final project proposals are due on January 7 and will be graded. The proposals should be 2 pages excluding references (in the same stylefile as the Debate Positions) and should cover the research question, closest related work, proposed methodology (including planned evaluation metrics and baselines), and dataset to be used.
+There is an opportunity to optionally submit a project proposal for initial feedback by Dec 17. The instructors will provide feedback but will not grade this optional draft. The final project proposals are due on January 7 and will be graded. The proposals should be 2 pages excluding references (in the same stylefile as the Debate Positions) and should cover the research question, closest related work, proposed methodology (including planned evaluation metrics and baselines), and dataset to be used.
 
 
 ## Timeline
